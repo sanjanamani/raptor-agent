@@ -1,0 +1,20 @@
+# RAPTOR — pinned runtime deps (deployable to Render)
+# Phase 0 only strictly needs streamlit; the rest are declared now so the
+# deploy target doesn't shift underneath us as later phases land.
+
+streamlit==1.40.2
+python-dotenv==1.0.1
+
+# Reasoning nodes (Phase 1+)
+anthropic==0.40.0
+langgraph==0.2.53
+langchain-core==0.3.21
+
+# Chase call (Phase 3) — Twilio + ElevenLabs
+twilio==9.3.7
+elevenlabs==1.13.0
+
+# Gmail send behind --live-send (Phase 2, optional)
+google-api-python-client==2.151.0
+google-auth==2.36.0
+google-auth-oauthlib==1.2.1

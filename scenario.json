@@ -1,0 +1,15 @@
+{
+  "goal": "Lock the Eaton Physical AI Lab zone-2 steering review for next Thursday 2pm to get a go/no-go decision on funding the next build phase. Need the decision-makers confirmed and the right pre-read in their hands.",
+  "roster": [
+    {"name": "Ross Schalmo", "role": "Chief Data & AI Officer (decision owner)", "email": "ross@example.com", "phone": "env:CHASE_TEST_NUMBER"},
+    {"name": "Finance Director", "role": "Controls the funding sign-off", "email": "fin@example.com", "phone": "env:CHASE_TEST_NUMBER"},
+    {"name": "HCL Client Partner", "role": "Owns the engagement, runs the review", "email": "cp@example.com", "phone": "env:CHASE_TEST_NUMBER"},
+    {"name": "Reliability Lead", "role": "Technical SME, presents the zone-2 pilot results", "email": "rel@example.com", "phone": "env:CHASE_TEST_NUMBER"},
+    {"name": "Plant Manager A", "role": "Affected site, will operate it, but not a decider here", "email": "pma@example.com", "phone": "env:CHASE_TEST_NUMBER"},
+    {"name": "Comms Coordinator", "role": "Schedules rooms / logistics", "email": "comms@example.com", "phone": "env:CHASE_TEST_NUMBER"},
+    {"name": "Procurement Analyst", "role": "No role in a go/no-go funding decision", "email": "proc@example.com", "phone": "env:CHASE_TEST_NUMBER"}
+  ],
+  "expected_loop_in": ["Ross Schalmo", "Finance Director", "HCL Client Partner", "Reliability Lead"],
+  "expected_inform": ["Plant Manager A", "Comms Coordinator"],
+  "expected_leave_out": ["Procurement Analyst"]
+}
